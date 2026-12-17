@@ -10,7 +10,7 @@ CARACTERISTICAS PRINCIPALES
 4. Calculadora de costos: cotizacion por combinacion de destinos/servicios, cantidad de dias/noches y numero de personas.
 5. Auditoria de seguridad: registro cronologico de eventos relevantes (mas recientes primero) consultable por administradores.
 
-SUPUESTO DE CALCULO DE TARIFAS
+CALCULO DE TARIFAS
 
 - El costo_base de cada destino representa la tarifa base por dia o por servicio/actividad (por ejemplo, alojamiento, comida, restaurante o entrada a un evento).
 - En la calculadora de costos, la suma de servicios seleccionados se multiplica por la cantidad de dias/noches (por defecto 1) y luego por la cantidad de personas.
